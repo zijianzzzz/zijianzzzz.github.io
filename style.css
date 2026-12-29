@@ -95,6 +95,7 @@ summary::-webkit-details-marker { display: none; }
   background-color: #e6ebff;
 }
 .reports { background-position: 99.8% .9%; }
+.nutrimap { background: #effcc5 url(assets/nutrimap.webp) center / cover no-repeat; }
 .morph { background-position: .2% 99.1%; }
 .xr { background-position: 99.8% 99.1%; }
 .copy { display: grid; gap: .38em; max-width: 29em; font-size: var(--reading); line-height: 1.42; color: var(--detail); text-wrap: pretty; }

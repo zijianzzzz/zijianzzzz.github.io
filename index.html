@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://zijianzzzz.github.io/">
   <meta property="og:title" content="Zijian Zhong | Software Engineer">
-  <meta property="og:description" content="Explore my work in video generation, document retrieval, image morphing and virtual reality.">
+  <meta property="og:description" content="Explore my work in video generation, document retrieval, NutriMap store search, image morphing and virtual reality.">
   <meta property="og:image" content="https://zijianzzzz.github.io/assets/loop.webp">
   <meta property="og:url" content="https://zijianzzzz.github.io/">
   <meta property="og:type" content="website">
@@ -85,6 +85,21 @@
         <div class="more">
           <p>A figure might appear in a table while the explanation sits several paragraphs away. I processed those two formats separately, then used an open embedding model to make both searchable in Chinese.</p>
           <p>For each question, my service retrieves relevant passages and table entries and passes them to a language model as context for the answer.</p>
+        </div>
+      </details>
+      <details id="nutrimap">
+        <summary>
+          <span class="thumb nutrimap" aria-hidden="true"></span>
+          <span class="copy">
+            <strong>NutriMap Store Finder</strong>
+            <span>A search tool for finding nearby stores that carry foods matching a shopper’s dietary needs.</span>
+            <span class="tools">Node.js   /   MySQL   /   Google Cloud</span>
+          </span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="more">
+          <p>A shopper can set a minimum for fiber and a maximum for sugar. The API filters products first, then ranks stores that carry a match by straight-line distance from the shopper.</p>
+          <p>For this team project at UIUC, I built the Node.js search endpoint, wrapped MySQL queries in reusable functions and implemented user login. I deployed the API to Google Compute Engine.</p>
         </div>
       </details>
       <details id="morphing">
@@ -164,5 +179,13 @@
     <a href="mailto:zijianz7@illinois.edu">zijianz7@illinois.edu <svg aria-hidden="true"><use href="#arrow"/></svg></a>
     <a href="#top">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a>
   </footer>
+  <script>
+    function openLinkedProject() {
+      const project = document.getElementById(location.hash.slice(1));
+      if (project?.matches('#work details')) project.open = true;
+    }
+    openLinkedProject();
+    addEventListener('hashchange', openLinkedProject);
+  </script>
 </body>
 </html>
