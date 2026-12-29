@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zijian Zhong | Software Engineer</title>
+  <meta name="description" content="Backend systems and AI applications by Zijian Zhong, a Master of Computer Science student at the University of Illinois Urbana-Champaign.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://zijianzzzz.github.io/">
+  <meta property="og:title" content="Zijian Zhong | Software Engineer">
+  <meta property="og:description" content="Explore my work in video generation, document retrieval, image morphing and virtual reality.">
+  <meta property="og:image" content="https://zijianzzzz.github.io/assets/loop.webp">
+  <meta property="og:url" content="https://zijianzzzz.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/zz.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="assets/inter.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a href="#main" class="skip">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M5 19 19 5M5.5 5H19v13.5"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-7-7 7 7 7-7"/>
+    </symbol>
+  </svg>
+  <header class="wrap">
+    <a class="home" href="#top" aria-label="Zijian Zhong, home"><img src="assets/zz.svg" width="56" height="35" alt=""></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a><a href="#experience">Experience</a><a href="#education">Education</a>
+    </nav>
+    <div class="profiles">
+      <a href="https://github.com/zijianzzzz" aria-label="GitHub profile" title="GitHub" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.54-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23A11.56 11.56 0 0 1 12 6.3c1.02 0 2.05.14 3 .41 2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.38.82 1.11.82 2.24v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/zijian-zhong-362603235/" aria-label="LinkedIn profile" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.35 1h19.3A1.35 1.35 0 0 1 23 2.35v19.3A1.35 1.35 0 0 1 21.65 23H2.35A1.35 1.35 0 0 1 1 21.65V2.35A1.35 1.35 0 0 1 2.35 1Zm1.98 8.23h3.29v10.46H4.33zm1.65-5.27a1.91 1.91 0 1 0 0 3.82 1.91 1.91 0 1 0 0-3.82zm3.99 5.27v10.46h3.26v-5.18c0-1.37.27-2.7 1.96-2.7 1.66 0 1.68 1.56 1.68 2.79v5.09h3.27v-5.75c0-2.81-.61-4.97-3.89-4.97a3.43 3.43 0 0 0-3.11 1.71h-.05V9.23z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name">Zijian Zhong<span>.</span></h1>
+        <p class="role">Software Engineer</p>
+        <p class="bio"><span>I build backend systems and AI applications.</span> I’m finishing my Master of Computer Science at the University of Illinois Urbana-Champaign.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">View work <svg aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="button" href="Zijian_Zhong_Resume.pdf" target="_blank" rel="noopener" aria-label="Résumé (PDF, opens in a new tab)">Résumé <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <img class="sculpture" alt="" fetchpriority="high" src="assets/loop.webp" width="1402" height="1122">
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work<span>.</span></h2>
+      <details id="video">
+        <summary>
+          <span class="thumb video" aria-hidden="true"></span>
+          <span class="copy">
+            <strong>Video generation pipeline</strong>
+            <span>A batch workflow that produced over 10,000 videos for enterprise clients.</span>
+            <span class="tools">Python   /   FastAPI   /   FFmpeg</span>
+          </span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="more">
+          <p>Each video started with a set of data and a template. I built the Python services that fetched the data, generated narration with Kokoro and assembled the audio and visuals with FFmpeg.</p>
+          <p>The team’s existing queue handled batches of video requests. I added the ability to restart video generation jobs on that queue.</p>
+        </div>
+      </details>
+      <details id="reports">
+        <summary>
+          <span class="thumb reports" aria-hidden="true"></span>
+          <span class="copy">
+            <strong>Report Q&amp;A</strong>
+            <span>A search tool that answers questions using text and tables from Chinese business reports.</span>
+            <span class="tools">Python   /   Vector search   /   RAG</span>
+          </span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="more">
+          <p>A figure might appear in a table while the explanation sits several paragraphs away. I processed those two formats separately, then used an open embedding model to make both searchable in Chinese.</p>
+          <p>For each question, my service retrieves relevant passages and table entries and passes them to a language model as context for the answer.</p>
+        </div>
+      </details>
+      <details id="morphing">
+        <summary>
+          <span class="thumb morph" aria-hidden="true"></span>
+          <span class="copy">
+            <strong>Image morphing</strong>
+            <span>Two ways to turn a pair of still images into a smooth transition.</span>
+            <span class="tools">Python   /   Delaunay   /   Thin-plate splines</span>
+          </span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="more">
+          <p>Starting from matching points on two images, I used Delaunay triangulation to divide each image into small regions and an affine transform to move each triangle into place.</p>
+          <p>I also implemented thin-plate spline warping and compared the two methods by looking for misaligned landmarks and distortion between control points.</p>
+          <a href="https://github.com/zijianzzzz/CS445-final-project-image-morphing" target="_blank" rel="noopener noreferrer">See the code and examples <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </details>
+      <details id="xr">
+        <summary>
+          <span class="thumb xr" aria-hidden="true"></span>
+          <span class="copy">
+            <strong>XR portfolio</strong>
+            <span>Interactive games and simulations built for virtual reality.</span>
+            <span class="tools">Unity   /   C#   /   VR</span>
+          </span>
+          <span class="toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="more">
+          <p>I built puzzles, livestock simulations and outdoor interactions in Unity. My XR portfolio walks through my contributions to three team projects, <em>The Vampire’s Seals</em>, <em>VR Farm</em> and <em>FarmSide</em>.</p>
+          <a href="https://zijianzzzz.github.io/xr-portfolio/" target="_blank" rel="noopener">Explore the XR portfolio <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </details>
+    </section>
+
+    <section id="experience" class="history" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience<span>.</span></h2>
+      <article>
+        <p>May – Aug 2026</p>
+        <div><h3>Developer Intern</h3><strong>Visual1st</strong>
+          <p>Built an internal dashboard for monitoring and restarting API services.</p>
+        </div>
+      </article>
+      <article>
+        <p>Feb 2025 – Jan 2026</p>
+        <div><h3>Software Engineer</h3><strong>Visual1st</strong>
+          <p>Developed video generation and document search tools for enterprise clients.</p>
+        </div>
+      </article>
+      <article>
+        <p>Jul – Aug 2024</p>
+        <div><h3>OCR Intern</h3><strong>Yuan Guang Software</strong>
+          <p>Fine-tuned a document layout model for scanned receipts.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="education" class="history" aria-labelledby="education-title">
+      <h2 id="education-title">Education<span>.</span></h2>
+      <article>
+        <p>Expected May 2027</p>
+        <div><h3>University of Illinois Urbana-Champaign</h3>
+          <p>Master of Computer Science</p>
+        </div>
+      </article>
+      <article>
+        <p>Dec 2024</p>
+        <div><h3>Rensselaer Polytechnic Institute</h3>
+          <p>B.S. in Computer Science and Mathematics</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <h2>Get in touch<span>.</span></h2>
+    <a href="mailto:zijianz7@illinois.edu">zijianz7@illinois.edu <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="#top">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a>
+  </footer>
+</body>
+</html>
